@@ -1,0 +1,11 @@
+mkdir PhotoVault
+cd PhotoVault
+📦 PhotoVault
+ ┣ 📂 lambda/
+ ┃ ┣ upload_handler.py
+ ┣ 📂 web/
+ ┃ ┣ index.html
+ ┃ ┣ script.js
+ ┣ 📄 requirements.txt
+ ┣ 📄 README.md
+ ┗ 📄 .gitignore
